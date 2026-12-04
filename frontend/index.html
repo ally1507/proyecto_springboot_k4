@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus K4 - Panel de gestión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<aside>
+  <div><h1>Campus K4</h1><p>Panel de gestión</p></div>
+  <nav id="nav"></nav>
+  <div class="login">
+    <span id="estado" class="pill">Sin sesión</span>
+    <input id="u" placeholder="Usuario" autocomplete="username">
+    <input id="p" type="password" placeholder="Contraseña" autocomplete="current-password">
+    <button class="sec" id="entrar">Iniciar sesión</button>
+    <button class="sec" id="salir" hidden>Cerrar sesión</button>
+  </div>
+</aside>
+<main>
+  <h2 id="titulo"></h2>
+  <div class="card"><form id="form"></form></div>
+  <div class="card" id="extras"></div>
+  <div class="card tabla" id="lista"></div>
+</main>
+<div id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
